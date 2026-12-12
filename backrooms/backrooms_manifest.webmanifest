@@ -1,0 +1,15 @@
+{
+  "name": "BACKROOMS: NOCLIP",
+  "short_name": "BACKROOMS",
+  "description": "Ты провалился сквозь текстуры реальности. Жёлтые комнаты без конца, гул ламп, влажный ковёр. Найди выход, пока рассудок не растворился.",
+  "start_url": "./",
+  "id": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#b8a83c",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "backrooms_icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
