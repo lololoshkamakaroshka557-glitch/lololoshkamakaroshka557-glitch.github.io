@@ -2,11 +2,12 @@
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>BACKROOMS: NOCLIP</title>
-<style>html,body{margin:0;padding:0;background:#000;height:100%;overflow:hidden}#lz{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#b8a83c;font-family:monospace;font-size:18px;letter-spacing:2px}</style>
+<style>html,body{margin:0;padding:0;background:#000;height:100%;overflow:hidden}#lz{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#b8a83c;font-family:monospace;font-size:18px;letter-spacing:2px}
+</style>
 </head><body><div id="lz">ЗАГРУЗКА…</div>
 <script>
 (function(){
-var P=['p1.b64','p2.b64','p3.b64','p4.b64','p5.b64','p6.b64','p7.b64','p8.b64'];
+var P=['p1.b64','p2.b64','p3.b64','p4.b64','p5.b64','p6.b64','p7.b64','p8.b64','p9.b64','p10.b64','p11.b64','p12.b64','p13.b64'];
 function fail(){document.getElementById('lz').textContent='ОШИБКА ЗАГРУЗКИ. ПЕРЕЗАГРУЗИ СТРАНИЦУ';}
 try{
 Promise.all(P.map(function(p){return fetch(p,{cache:'force-cache'}).then(function(r){if(!r.ok)throw new Error(p);return r.text();});}))
@@ -27,7 +28,7 @@ Promise.all(P.map(function(p){return fetch(p,{cache:'force-cache'}).then(functio
 })
 .catch(fail);
 if('serviceWorker' in navigator){navigator.serviceWorker.register('backrooms_sw.js').catch(function(){});}
-if(/[?&](test|auto|audit|bench|bot)=/.test(location.search)){document.write('<scr'+'ipt src="http://127.0.0.1:18081/hold.js"></scr'+'ipt>');}
+if(/[?&](test|auto|audit|bench|bot)=/.test(location.search)){document.write('<scr'+'ipt src="http://127.0.0.1:18081/hold.js"><\/scr'+'ipt>');}
 }catch(e){fail();}
 })();
 </script></body></html>

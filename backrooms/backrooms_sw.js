@@ -1,6 +1,6 @@
 /* BACKROOMS: NOCLIP — service worker (Pages, loader-сборка) */
-var CNAME='br-pages-v56';
-var ASSETS=['./','./index.html','./p1.b64','./p2.b64','./p3.b64','./p4.b64','./p5.b64','./p6.b64','./p7.b64','./p8.b64','./backrooms_icon.svg','./backrooms_manifest.webmanifest'];
+var CNAME='br-pages-v60';
+var ASSETS=['./','./index.html','./p1.b64','./p2.b64','./p3.b64','./p4.b64','./p5.b64','./p6.b64','./p7.b64','./p8.b64','./p9.b64','./p10.b64','./p11.b64','./p12.b64','./p13.b64','./backrooms_icon.svg','./backrooms_manifest.webmanifest'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(CNAME).then(function(c){return c.addAll(ASSETS);}));self.skipWaiting();});
 self.addEventListener('activate',function(e){
