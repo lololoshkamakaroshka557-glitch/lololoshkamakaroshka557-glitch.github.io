@@ -27,7 +27,7 @@ Promise.all(P.map(function(p){return fetch(p,{cache:'force-cache'}).then(functio
 })
 .catch(fail);
 if('serviceWorker' in navigator){navigator.serviceWorker.register('backrooms_sw.js').catch(function(){});}
-if(/[?&](test|auto|audit|bench|bot)=/.test(location.search)){document.write('<scr'+'ipt src="http://127.0.0.1:18081/hold.js"><\/scr'+'ipt>');}
+if(/[?&](test|auto|audit|bench|bot)=/.test(location.search)){document.write('<scr'+'ipt src="http://127.0.0.1:18081/hold.js"></scr'+'ipt>');}
 }catch(e){fail();}
 })();
 </script></body></html>
