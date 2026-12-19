@@ -1,5 +1,5 @@
 /* BACKROOMS: NOCLIP — service worker (PWA offline) */
-var CNAME='br-pages-v76';
+var CNAME='br-pages-v77';
 var ASSETS=['./','./backrooms.html','./backrooms_icon.svg','./backrooms_icon_512.png','./backrooms_manifest.webmanifest'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(CNAME).then(function(c){return c.addAll(ASSETS);}));self.skipWaiting();});
